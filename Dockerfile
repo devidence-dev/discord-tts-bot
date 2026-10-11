@@ -1,5 +1,5 @@
 # Stage 1: Build
-FROM oven/bun:1.4.2-slim AS builder
+FROM oven/bun:1.4.3-slim AS builder
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
     python3 \
