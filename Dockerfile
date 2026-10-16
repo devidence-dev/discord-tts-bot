@@ -35,7 +35,7 @@ LABEL org.opencontainers.image.source="https://github.com/devidence-dev/discord-
 COPY --from=builder /usr/local/bin/bun /usr/bin/bun
 
 # Copy static ffmpeg binaries (essential for audio playback).
-COPY --from=mwader/static-ffmpeg:7.1 /ffmpeg /usr/local/bin/
+COPY --from=mwader/static-ffmpeg:9.0 /ffmpeg /usr/local/bin/
 # COPY --from=mwader/static-ffmpeg:7.1 /ffprobe /usr/local/bin/
 
 WORKDIR /opt/app
