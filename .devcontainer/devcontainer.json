@@ -1,6 +1,6 @@
 {
   "name": "Discord TTS Bot Dev Container",
-  "image": "oven/bun:1.4.3",
+  "image": "oven/bun:1.4.5",
   "shutdownAction": "stopContainer",
   "runArgs": [
     "--name",
